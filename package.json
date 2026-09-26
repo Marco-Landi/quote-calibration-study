@@ -1,0 +1,14 @@
+{
+  "name": "quote-calibration-study",
+  "version": "1.0.0",
+  "description": "Le quote dei bookmaker dicono la verita? Analisi di calibrazione su 12.708 partite dei 5 maggiori campionati europei.",
+  "type": "module",
+  "scripts": {
+    "scarica": "node scarica-dati.mjs",
+    "analizza": "node analizza-quote.mjs"
+  },
+  "license": "MIT",
+  "author": "Marco Landi - BonusHunters.it",
+  "homepage": "https://www.bonushunters.it",
+  "private": false
+}

@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+
+# I CSV grezzi NON vanno nel repo: sono di football-data.co.uk.
+# Si riscaricano con `node scarica-dati.mjs` in pochi secondi.
+data/

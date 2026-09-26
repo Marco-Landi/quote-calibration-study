@@ -1,0 +1,160 @@
+==============================================================================
+LE QUOTE DEI BOOKMAKER DICONO LA VERITA?
+Analisi di calibrazione su quote di chiusura Bet365
+==============================================================================
+
+Partite analizzate: 12708
+Esiti analizzati:   38124
+Stagioni:           1920, 2021, 2122, 2223, 2324, 2425, 2526, 2627
+
+per campionato:
+  Serie A           2710 partite
+  Premier League    2710 partite
+  Liga              2729 partite
+  Bundesliga        2178 partite
+  Ligue 1           2381 partite
+
+------------------------------------------------------------------------------
+1. IL MARGINE: quanto si tiene il bookmaker
+------------------------------------------------------------------------------
+
+Margine medio Bet365 (chiusura): 5.59%
+Margine medio Pinnacle (chiusura): 2.73%   (su 11604 partite)
+Differenza: 2.86 punti a favore di Pinnacle
+
+andamento per stagione (Bet365):
+  2019-20  5.58%   (1725 partite)
+  2020-21  5.71%   (1825 partite)
+  2021-22  5.63%   (1826 partite)
+  2022-23  5.51%   (1826 partite)
+  2023-24  5.43%   (1752 partite)
+  2024-25  5.62%   (1752 partite)
+  2025-26  5.64%   (1752 partite)
+  2026-27  5.59%   (250 partite)
+
+------------------------------------------------------------------------------
+2. DOVE STA IL MARGINE: e distribuito equamente sui tre esiti?
+------------------------------------------------------------------------------
+
+Per ogni esito confronto la probabilita LORDA (1/quota, margine incluso)
+con quella NORMALIZZATA. La differenza e il margine caricato su quell esito.
+
+fascia prob.      n     margine caricato
+  0- 10%    1155     +0.44 punti  (= +5.7% sulla probabilita)
+ 10- 20%    5955     +0.90 punti  (= +5.7% sulla probabilita)
+ 20- 30%   14286     +1.42 punti  (= +5.5% sulla probabilita)
+ 30- 45%    8277     +2.01 punti  (= +5.5% sulla probabilita)
+ 45- 60%    4988     +2.90 punti  (= +5.6% sulla probabilita)
+ 60-101%    3463     +3.95 punti  (= +5.7% sulla probabilita)
+
+------------------------------------------------------------------------------
+3. CALIBRAZIONE: il bookmaker ci prende?
+------------------------------------------------------------------------------
+
+Tolto il margine, confronto probabilita prevista e frequenza reale.
+IC95 = margine di errore al 95%. Se |scarto| < IC95 lo scarto e rumore.
+
+fascia prob.      n    prevista%  reale%   scarto   IC95    verdetto
+  0-  5%     129        4.4     6.2      1.8  ±3.5    rumore
+  5- 10%    1026        8.1     7.1     -1.0  ±1.7    rumore
+ 10- 15%    2261       12.8    11.4     -1.4  ±1.4    rumore
+ 15- 20%    3694       17.8    16.8     -1.0  ±1.2    rumore
+ 20- 25%    5436       22.8    22.1     -0.7  ±1.1    rumore
+ 25- 30%    8850       27.4    27.8      0.4  ±0.9    rumore
+ 30- 35%    3747       32.1    30.9     -1.3  ±1.5    rumore
+ 35- 40%    2437       37.5    37.5     -0.1  ±1.9    rumore
+ 40- 50%    4171       44.9    45.4      0.4  ±1.5    rumore
+ 50- 60%    2910       54.9    56.0      1.1  ±1.8    rumore
+ 60- 70%    2031       64.7    67.7      3.0  ±2.1    SCARTO REALE
+ 70- 80%    1073       74.5    75.9      1.4  ±2.6    rumore
+ 80-101%     359       83.6    84.1      0.5  ±3.8    rumore
+
+------------------------------------------------------------------------------
+4. LO STESSO TEST, CAMPIONATO PER CAMPIONATO
+------------------------------------------------------------------------------
+
+Tre gruppi larghi, per avere numeri robusti:
+  sfavoriti = esiti sotto il 25%   favoriti = esiti sopra il 45%
+
+campionato        gruppo              n    prevista%  reale%  scarto   IC95   verdetto
+Serie A           sfavoriti (<25%)    2689      18.1    16.1    -1.9  ±1.5   SCARTO REALE
+Serie A           medi (25-45%)       3625      31.7    32.0     0.3  ±1.5   rumore
+Serie A           favoriti (>=45%)    1816      59.2    61.4     2.2  ±2.3   rumore
+Premier League    sfavoriti (<25%)    2884      17.9    17.8    -0.1  ±1.4   rumore
+Premier League    medi (25-45%)       3361      31.6    31.5    -0.1  ±1.6   rumore
+Premier League    favoriti (>=45%)    1885      60.0    60.4     0.3  ±2.2   rumore
+Liga              sfavoriti (<25%)    2446      18.0    16.0    -2.1  ±1.5   SCARTO REALE
+Liga              medi (25-45%)       4031      31.9    32.1     0.1  ±1.4   rumore
+Liga              favoriti (>=45%)    1710      58.5    61.1     2.6  ±2.3   SCARTO REALE
+Bundesliga        sfavoriti (<25%)    2319      18.2    18.2    -0.1  ±1.6   rumore
+Bundesliga        medi (25-45%)       2737      31.9    32.3     0.4  ±1.7   rumore
+Bundesliga        favoriti (>=45%)    1478      59.8    59.1    -0.7  ±2.5   rumore
+Ligue 1           sfavoriti (<25%)    2208      18.5    18.3    -0.2  ±1.6   rumore
+Ligue 1           medi (25-45%)       3373      31.6    31.7     0.1  ±1.6   rumore
+Ligue 1           favoriti (>=45%)    1562      58.1    58.1     0.1  ±2.4   rumore
+
+TUTTE INSIEME     sfavoriti (<25%)   12546      18.1    17.2    -0.9  ±0.7   SCARTO REALE
+TUTTE INSIEME     medi (25-45%)      17127      31.7    31.9     0.2  ±0.7   rumore
+TUTTE INSIEME     favoriti (>=45%)    8451      59.1    60.1     1.0  ±1.0   rumore
+
+------------------------------------------------------------------------------
+4b. CASA, PAREGGIO O TRASFERTA: il bookmaker sbaglia su qualcuno in particolare?
+------------------------------------------------------------------------------
+
+esito         n     prevista%  reale%  scarto   IC95   verdetto
+vittoria casa   12708      43.6    43.1    -0.6  ±0.9  rumore
+pareggio        12708      24.8    25.2     0.5  ±0.8  rumore
+vittoria fuori  12708      31.6    31.7     0.1  ±0.8  rumore
+
+------------------------------------------------------------------------------
+5. IL MERCATO IMPARA? apertura contro chiusura
+------------------------------------------------------------------------------
+
+Su 12704 partite con entrambe le quote (Brier score, piu basso = meglio):
+  quota di APERTURA:  0.19289
+  quota di CHIUSURA:  0.19234
+  miglioramento:      0.29%
+
+La quota di chiusura e piu accurata: nelle ore prima del calcio d inizio
+il mercato assorbe informazione (formazioni, infortuni, denaro scommesso).
+
+------------------------------------------------------------------------------
+6. QUANTO PERDE CHI GIOCA A SISTEMA
+------------------------------------------------------------------------------
+
+1 euro su ogni partita, quote di chiusura Bet365, margine incluso.
+
+strategia                     giocate     ROI      su 1.000 euro giocati
+sempre il favorito              8451    -4.03%         -40 euro
+sempre la casa                 12708    -8.37%         -84 euro
+sempre il pareggio             12708    -4.12%         -41 euro
+sempre la trasferta            12708    -7.32%         -73 euro
+sempre lo sfavorito (<25%)     12546   -10.75%        -107 euro
+sempre il colpaccio (<10%)      1155   -11.30%        -113 euro
+
+------------------------------------------------------------------------------
+7. LA DOMANDA VERA: quante partite servono per dimostrare un vantaggio?
+------------------------------------------------------------------------------
+
+Se qualcuno dice di avere un vantaggio del X%, quante giocate servono
+per distinguerlo dalla fortuna con ragionevole certezza?
+(test a due code, 95% di confidenza, 80% di potenza)
+
+Quota media nel campione:   3.70
+Quota mediana nel campione: 3.30
+Uso la MEDIANA: la media e gonfiata dai colpacci a quota altissima,
+e piu varianza significa piu partite necessarie, quindi la mediana
+e la scelta prudente (da numeri piu piccoli, non piu grandi).
+
+vantaggio dichiarato   partite necessarie
+     1%                     180.320   (475 stagioni di Serie A)
+     2%                      45.080   (119 stagioni di Serie A)
+     3%                      20.036   (53 stagioni di Serie A)
+     5%                        7213   (19 stagioni di Serie A)
+    10%                        1804   (5 stagioni di Serie A)
+
+Per confronto: una stagione di Serie A sono 380 partite.
+
+==============================================================================
+FINE
+==============================================================================

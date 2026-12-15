@@ -1,5 +1,7 @@
 # Le quote dei bookmaker dicono la verità?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25245599.svg)](https://doi.org/10.5281/zenodo.25245599)
+
 Analisi di calibrazione su **12.708 partite** dei cinque maggiori campionati europei, stagioni 2019-20 → 2026-27.
 
 Studio pubblicato da [BonusHunters.it](https://www.bonushunters.it). Codice, dati e metodo sono qui perché il risultato sia verificabile da chiunque, non perché ci si debba fidare di noi.

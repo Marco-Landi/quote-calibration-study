@@ -1,0 +1,35 @@
+{
+  "title": "Do bookmakers' odds tell the truth? A calibration study of 12,708 football matches",
+  "description": "Calibration study of 12,708 matches from the five biggest European football leagues, seasons 2019-20 to 2026-27, using Bet365 closing odds. Decimal odds are converted to implied probabilities and normalised to remove the bookmaker margin, then compared with observed frequencies using 95% binomial confidence intervals. The market is well calibrated (12 of 13 probability bands within the interval, accuracy within about one percentage point); the margin is the only large, stable quantity (5.59% for Bet365 against 2.73% for Pinnacle); a favourite-longshot bias is small and inconsistent across leagues; no mechanical strategy is profitable; proving a 2% edge would require about 45,080 matches. Published in Italian on BonusHunters.it.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Landi, Marco",
+      "affiliation": "BonusHunters.it"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "sports betting",
+    "odds calibration",
+    "football",
+    "bookmaker margin",
+    "favourite-longshot bias",
+    "probability"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.bonushunters.it/news/ai-scommesse-battere-quote-bookmaker-studio",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Marco-Landi/quote-calibration-study",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

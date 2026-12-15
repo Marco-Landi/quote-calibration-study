@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Do bookmakers' odds tell the truth? A calibration study of 12,708 football matches"
+type: software
+authors:
+  - family-names: Landi
+    given-names: Marco
+    affiliation: BonusHunters.it
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/Marco-Landi/quote-calibration-study"
+url: "https://www.bonushunters.it/news/ai-scommesse-battere-quote-bookmaker-studio"
+keywords:
+  - "sports betting"
+  - "odds calibration"
+  - "football"
+  - "bookmaker margin"
+  - "favourite-longshot bias"
+  - "probability"
